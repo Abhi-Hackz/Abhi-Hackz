@@ -136,27 +136,27 @@
 <text x="830" y="358" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11" fill="#4A5868" letter-spacing="2">ATTACK SURFACE MONITOR</text>
 <g opacity="0"><text x="34" y="70" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#27C6DC">┌──(<tspan fill="#3CE88F">abhi㉿hackz</tspan>)-[<tspan fill="#E7EDF5">~</tspan>]</text><text x="34" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#27C6DC">└─<tspan fill="#3CE88F">$</tspan></text>
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.40s" fill="freeze"/></g>
-  <clipPath id="c79963465"><rect x="68" y="74" height="21.0" width="0">
+  <clipPath id="c62992535"><rect x="68" y="74" height="21.0" width="0">
     <animate attributeName="width" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4" dur="0.21s" begin="0.75s" fill="freeze" calcMode="discrete"/>
   </rect></clipPath>
   <text x="68" y="88" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" font-weight="400" fill="#E7EDF5"
-        textLength="50.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#c79963465)" >whoami</text>
+        textLength="50.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#c62992535)" >whoami</text>
 
-  <clipPath id="c62673867"><rect x="34" y="102" height="57.0" width="0">
+  <clipPath id="c19077618"><rect x="34" y="102" height="57.0" width="0">
     <animate attributeName="width" values="0.0;22.8;45.6;68.4;91.2;114.0;136.8;159.6;182.4;205.2;228.0;250.8;273.6;296.4;319.2;342.0;364.8" dur="0.73s" begin="1.31s" fill="freeze" calcMode="discrete"/>
   </rect></clipPath>
   <text x="34" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="38" font-weight="700" fill="#3CE88F"
-        textLength="364.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#c62673867)" filter="url(#glow)">ABHISHEK BHASKAR</text>
+        textLength="364.8" lengthAdjust="spacingAndGlyphs" clip-path="url(#c19077618)" filter="url(#glow)">ABHISHEK BHASKAR</text>
 <g opacity="0"><text x="34" y="168" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="15" fill="#8B98A9">aka <tspan fill="#FFD24D">Abhi HackZ</tspan> · Security Analyst · VAPT Engineer · CVE Researcher</text>
     <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="2.04s" fill="freeze"/></g>
 <g opacity="0"><text x="34" y="204" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#27C6DC">┌──(<tspan fill="#3CE88F">abhi㉿hackz</tspan>)-[<tspan fill="#E7EDF5">~</tspan>]</text><text x="34" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" fill="#27C6DC">└─<tspan fill="#3CE88F">$</tspan></text>
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.64s" fill="freeze"/></g>
-  <clipPath id="c76692648"><rect x="68" y="208" height="21.0" width="0">
+  <clipPath id="c40677078"><rect x="68" y="208" height="21.0" width="0">
     <animate attributeName="width" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6;126.0;134.4;142.8;151.2;159.6;168.0;176.4;184.8;193.2" dur="0.82s" begin="2.99s" fill="freeze" calcMode="discrete"/>
   </rect></clipPath>
   <text x="68" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" font-weight="400" fill="#E7EDF5"
-        textLength="193.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c76692648)" >cat ./recon/summary.txt</text>
-<g opacity="0"><text x="34" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="20" font-weight="700" fill="#3CE88F">33</text><text x="34" y="274" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#8B98A9">published CVEs</text>
+        textLength="193.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#c40677078)" >cat ./recon/summary.txt</text>
+<g opacity="0"><text x="34" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="20" font-weight="700" fill="#3CE88F">34</text><text x="34" y="274" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#8B98A9">published CVEs</text>
     <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="4.11s" fill="freeze"/></g>
 <g opacity="0"><text x="224" y="256" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="20" font-weight="700" fill="#27C6DC">MSRC</text><text x="224" y="274" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="11.5" fill="#8B98A9">+ NASA Hall of Fame</text>
     <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="4.36s" fill="freeze"/></g>
@@ -170,11 +170,11 @@
   <text x="68" y="326" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" font-weight="400" fill="#E7EDF5"
         textLength="0.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#c60784177)" ></text>
 
-  <clipPath id="c80943855"><rect x="68" y="312" height="21.0" width="0">
+  <clipPath id="c93001880"><rect x="68" y="312" height="21.0" width="0">
     <animate attributeName="width" values="0.0;8.4;16.8;25.2;33.6;42.0;50.4;58.8;67.2;75.6;84.0;92.4;100.8;109.2;117.6;126.0;134.4;142.8;151.2;159.6;168.0;176.4;184.8;193.2;201.6;210.0;218.4;226.8;235.2;243.6" dur="1.04s" begin="5.36s" fill="freeze" calcMode="discrete"/>
   </rect></clipPath>
   <text x="68" y="326" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="14" font-weight="400" fill="#FFD24D"
-        textLength="243.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c80943855)" >./engage --mode real-attacker</text>
+        textLength="243.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#c93001880)" >./engage --mode real-attacker</text>
 <rect x="315.6" y="314" width="9" height="16" fill="#3CE88F" opacity="0">
       <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.5;.51;1" dur="1s" begin="6.40s" repeatCount="indefinite"/></rect>
 <g opacity="0"><text x="34" y="356" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace" font-size="12" fill="#4A5868">// find the breach before it finds you.</text>

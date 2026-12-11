@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1118?style=flat-square&logo=linkedin&logoColor=27C6DC)](https://www.linkedin.com/in/abhi-hackz/)
 [![HackerOne](https://img.shields.io/badge/HackerOne-abhi__hackz-0B1118?style=flat-square&logo=hackerone&logoColor=E7EDF5)](https://hackerone.com/abhi_hackz)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Abhi__Hackz-0B1118?style=flat-square&logo=bugcrowd&logoColor=FF9F43)](https://bugcrowd.com/h/Abhi_Hackz)
-[![CVEs](https://img.shields.io/badge/CVEs-33-0B1118?style=flat-square&labelColor=0B1118&color=3CE88F)](https://abhihackz.com/cve/)
+[![CVEs](https://img.shields.io/badge/CVEs-34-0B1118?style=flat-square&labelColor=0B1118&color=3CE88F)](https://abhihackz.com/cve/)
 [![Hire](https://img.shields.io/badge/Book_an_engagement-3CE88F?style=flat-square&logo=protonmail&logoColor=0B1118)](https://abhihackz.com/contact/)
 
 </div>
@@ -25,10 +25,10 @@
 
 I break software the way real attackers do — then prove it, so the fix is never up for debate.
 **5+ years** of offensive security across web, API, mobile, cloud, network and AI/LLM systems,
-**1000+ applications and infrastructures** assessed, and **33 published CVEs** credited by the
+**1000+ applications and infrastructures** assessed, and **34 published CVEs** credited by the
 Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 
-<p align="center"><img src="./assets/stats.svg" width="100%" alt="33 published CVEs (1 critical, 13 high, 19 medium), 4 security advisories, 11 Halls of Fame and acknowledgements, 6 certifications" /></p>
+<p align="center"><img src="./assets/stats.svg" width="100%" alt="34 published CVEs (1 critical, 13 high, 20 medium), 4 security advisories, 11 Halls of Fame and acknowledgements, 6 certifications" /></p>
 
 ## `02` &nbsp;Key Findings
 
@@ -44,7 +44,7 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [**CVE-2026-118975**](https://abhihackz.com/cve/CVE-2026-118975/) | Progress Telerik Reporting | XML external entity injection in SVG processing | 🟡 6.5 |
 
 <details>
-<summary><b>📂 Full disclosure log — 33 CVEs</b></summary>
+<summary><b>📂 Full disclosure log — 34 CVEs</b></summary>
 <br/>
 
 | CVE | Product | Weakness | CVSS | Severity |
@@ -80,6 +80,7 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [CVE-2026-106153](https://abhihackz.com/cve/CVE-2026-106153/) | Kendo UI for jQuery | CWE-79 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-106160](https://abhihackz.com/cve/CVE-2026-106160/) | Kendo UI for jQuery | CWE-1321 · Prototype Pollution | 5.4 | 🟡 Medium |
 | [CVE-2026-106161](https://abhihackz.com/cve/CVE-2026-106161/) | Kendo UI for jQuery | CWE-80 · XSS | 5.4 | 🟡 Medium |
+| [CVE-2026-138701](https://abhihackz.com/cve/CVE-2026-138701/) | Telerik UI for Blazor (TreeView) | CWE-79 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-124686](https://abhihackz.com/cve/CVE-2026-124686/) | Kendo UI for jQuery (kendo.init) | CWE-95 · Code Injection | 5.4 | 🟡 Medium |
 | [CVE-2026-77168](https://abhihackz.com/cve/CVE-2026-77168/) | Revive Adserver | CWE-352 · CSRF | 4.3 | 🟡 Medium |
 
@@ -163,6 +164,28 @@ MASVS/MASTG-aligned Android + iOS VAPT platform — APK/IPA analysis, Frida bypa
 
 ### 📝 [VAPT Report Builder](https://abhihackz.com/report-builder/)
 Free in-browser tool that turns findings into client-ready PDF/Word reports. Runs 100% client-side — no data leaves your machine.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+### 🔍 SentryScan SCR
+**Source code review** tool, the third member of the SentryScan family. Reads a repository, package or app archive locally and gives every finding a description, impact, remediation and a proof of concept. GUI + CLI, SARIF export.
+<br/><sub><i>Available on request — <a href="https://abhihackz.com/contact/">get in touch</a>.</i></sub>
+
+</td>
+<td width="33%" valign="top">
+
+### 🧪 [SentryProbe](https://github.com/Abhi-Hackz/SentryProbe)
+**Free and open source (GPL-3.0)** security-testing companion app for rooted Android, for every security researcher. Names the protections an app carries, gets past root detection and TLS pinning with per-app switches, reads its traffic and runs built-in Frida.
+<br/><sub><b><a href="https://github.com/Abhi-Hackz/SentryProbe/releases/tag/v0.1.0">⬇ Download the APK (v0.1.0)</a></b> · <a href="https://github.com/Abhi-Hackz/SentryProbe">source</a> · <i>authorised testing only</i></sub>
+
+</td>
+<td width="33%" valign="top">
+
+### 🧰 [All products](https://abhihackz.com/products/)
+The full line-up with details, screenshots and how to get each one, on abhihackz.com.
 
 </td>
 </tr>
