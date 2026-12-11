@@ -170,16 +170,16 @@ Free in-browser tool that turns findings into client-ready PDF/Word reports. Run
 <tr>
 <td width="33%" valign="top">
 
-### 🔍 SentryScan SCR
+### 🔍 [SentryScan SCR](https://abhihackz.com/sentryscan-scr/)
 **Source code review** tool, the third member of the SentryScan family. Reads a repository, package or app archive locally and gives every finding a description, impact, remediation and a proof of concept. GUI + CLI, SARIF export.
-<br/><sub><i>Available on request — <a href="https://abhihackz.com/contact/">get in touch</a>.</i></sub>
+<br/><sub><a href="https://abhihackz.com/sentryscan-scr/">Product details</a> · <i>available on request</i></sub>
 
 </td>
 <td width="33%" valign="top">
 
 ### 🧪 [SentryProbe](https://github.com/Abhi-Hackz/SentryProbe)
 **Free and open source (GPL-3.0)** security-testing companion app for rooted Android, for every security researcher. Names the protections an app carries, gets past root detection and TLS pinning with per-app switches, reads its traffic and runs built-in Frida.
-<br/><sub><b><a href="https://github.com/Abhi-Hackz/SentryProbe/releases/tag/v0.1.0">⬇ Download the APK (v0.1.0)</a></b> · <a href="https://github.com/Abhi-Hackz/SentryProbe">source</a> · <i>authorised testing only</i></sub>
+<br/><sub><b><a href="https://github.com/Abhi-Hackz/SentryProbe/releases/tag/v0.1.0">⬇ Download the APK (v0.1.0)</a></b> · <a href="https://abhihackz.com/sentryprobe/">details</a> · <a href="https://github.com/Abhi-Hackz/SentryProbe">source</a> · <i>authorised testing only</i></sub>
 
 </td>
 <td width="33%" valign="top">
