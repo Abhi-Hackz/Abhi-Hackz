@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1118?style=flat-square&logo=linkedin&logoColor=27C6DC)](https://www.linkedin.com/in/abhi-hackz/)
 [![HackerOne](https://img.shields.io/badge/HackerOne-abhi__hackz-0B1118?style=flat-square&logo=hackerone&logoColor=E7EDF5)](https://hackerone.com/abhi_hackz)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Abhi__Hackz-0B1118?style=flat-square&logo=bugcrowd&logoColor=FF9F43)](https://bugcrowd.com/h/Abhi_Hackz)
-[![CVEs](https://img.shields.io/badge/CVEs-34-0B1118?style=flat-square&labelColor=0B1118&color=3CE88F)](https://abhihackz.com/cve/)
+[![CVEs](https://img.shields.io/badge/CVEs-40-0B1118?style=flat-square&labelColor=0B1118&color=3CE88F)](https://abhihackz.com/cve/)
 [![Hire](https://img.shields.io/badge/Book_an_engagement-3CE88F?style=flat-square&logo=protonmail&logoColor=0B1118)](https://abhihackz.com/contact/)
 
 </div>
@@ -25,10 +25,10 @@
 
 I break software the way real attackers do — then prove it, so the fix is never up for debate.
 **5+ years** of offensive security across web, API, mobile, cloud, network and AI/LLM systems,
-**1000+ applications and infrastructures** assessed, and **34 published CVEs** credited by the
+**1000+ applications and infrastructures** assessed, and **40 published CVEs** credited by the
 Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 
-<p align="center"><img src="./assets/stats.svg" width="100%" alt="34 published CVEs (1 critical, 13 high, 20 medium), 4 security advisories, 11 Halls of Fame and acknowledgements, 6 certifications" /></p>
+<p align="center"><img src="./assets/stats.svg" width="100%" alt="40 published CVEs (1 critical, 17 high, 22 medium), 4 security advisories, 11 Halls of Fame and acknowledgements, 6 certifications" /></p>
 
 ## `02` &nbsp;Key Findings
 
@@ -41,10 +41,11 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [**CVE-2026-119975**](https://abhihackz.com/cve/CVE-2026-119975/) | Microsoft · Visual Studio Code | Cross-site scripting escalating to remote code execution · acknowledged by MSRC | 🟠 **8.8** |
 | [**CVE-2026-92931**](https://abhihackz.com/cve/CVE-2026-92931/) | Progress Sitefinity · Next.js SDK | Server-side request forgery to attacker-controlled hosts | 🟠 **8.8** |
 | [**GHSA-7j66-6mw7-rgfx**](https://github.com/OpenMage/magento-lts/security/advisories/GHSA-7j66-6mw7-rgfx) | OpenMage (Magento LTS) | Predictable confirmation & password-reset tokens → account takeover | 🟠 **8.1** |
+| [**CVE-2026-104657**](https://abhihackz.com/cve/CVE-2026-104657/) | Progress Fiddler · Download & Setup Skill | Installer downloaded without integrity check → code execution (root on macOS) | 🟠 **7.5** |
 | [**CVE-2026-118975**](https://abhihackz.com/cve/CVE-2026-118975/) | Progress Telerik Reporting | XML external entity injection in SVG processing | 🟡 6.5 |
 
 <details>
-<summary><b>📂 Full disclosure log — 34 CVEs</b></summary>
+<summary><b>📂 Full disclosure log — 40 CVEs</b></summary>
 <br/>
 
 | CVE | Product | Weakness | CVSS | Severity |
@@ -52,6 +53,10 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [CVE-2026-91140](https://abhihackz.com/cve/CVE-2026-91140/) | Autonomous REST Connector GenAI Agents | CWE-78 · OS Command Injection | **9.6** | 🔴 Critical |
 | [CVE-2026-119975](https://abhihackz.com/cve/CVE-2026-119975/) | Microsoft Visual Studio Code | CWE-79 · XSS → Remote Code Execution | **8.8** | 🟠 High |
 | [CVE-2026-92931](https://abhihackz.com/cve/CVE-2026-92931/) | @progress/sitefinity-nextjs-sdk | CWE-918 · SSRF | **8.8** | 🟠 High |
+| [CVE-2026-104657](https://abhihackz.com/cve/CVE-2026-104657/) | Fiddler Download & Setup Skill <sub>(co-credited)</sub> | CWE-494 · Download Without Integrity Check | **7.5** | 🟠 High |
+| [CVE-2026-127267](https://abhihackz.com/cve/CVE-2026-127267/) | Kendo UI for jQuery (Editable error templates) | CWE-80 · XSS | **7.1** | 🟠 High |
+| [CVE-2026-127268](https://abhihackz.com/cve/CVE-2026-127268/) | Kendo UI for jQuery (TabStrip/Menu/PanelBar sprite class) | CWE-80 · XSS | **7.1** | 🟠 High |
+| [CVE-2026-127269](https://abhihackz.com/cve/CVE-2026-127269/) | Kendo UI for jQuery (Form error template) | CWE-79 · XSS | **7.1** | 🟠 High |
 | [CVE-2026-124687](https://abhihackz.com/cve/CVE-2026-124687/) | Kendo UI for jQuery (DropDownButton/SplitButton) | CWE-80 · XSS | **7.1** | 🟠 High |
 | [CVE-2026-124689](https://abhihackz.com/cve/CVE-2026-124689/) | Kendo UI for jQuery (ActionSheet) | CWE-79 · XSS | **7.1** | 🟠 High |
 | [CVE-2026-124690](https://abhihackz.com/cve/CVE-2026-124690/) | Kendo UI for jQuery (SVG icon sanitizer) | CWE-79 · XSS | **7.1** | 🟠 High |
@@ -64,6 +69,7 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [CVE-2026-124697](https://abhihackz.com/cve/CVE-2026-124697/) | Kendo UI for jQuery (Chart shared tooltip) | CWE-79 · XSS | **7.1** | 🟠 High |
 | [CVE-2026-124698](https://abhihackz.com/cve/CVE-2026-124698/) | Kendo UI for jQuery (Chart tooltip point values) | CWE-79 · XSS | **7.1** | 🟠 High |
 | [CVE-2026-118975](https://abhihackz.com/cve/CVE-2026-118975/) | Telerik Reporting (SVG processing) | CWE-611 · XXE | 6.5 | 🟡 Medium |
+| [CVE-2026-119102](https://abhihackz.com/cve/CVE-2026-119102/) | Telerik UI for Blazor (AI command filters) | CWE-20 · Column allowlist bypass | 6.5 | 🟡 Medium |
 | [CVE-2026-106138](https://abhihackz.com/cve/CVE-2026-106138/) | @progress/kendo-react-charts | CWE-80 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-106139](https://abhihackz.com/cve/CVE-2026-106139/) | @progress/kendo-vue-charts | CWE-80 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-106134](https://abhihackz.com/cve/CVE-2026-106134/) | @progress/kendo-react-layout (Menu) | CWE-79 · XSS | 5.4 | 🟡 Medium |
@@ -82,6 +88,7 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [CVE-2026-106161](https://abhihackz.com/cve/CVE-2026-106161/) | Kendo UI for jQuery | CWE-80 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-138701](https://abhihackz.com/cve/CVE-2026-138701/) | Telerik UI for Blazor (TreeView) | CWE-79 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-124686](https://abhihackz.com/cve/CVE-2026-124686/) | Kendo UI for jQuery (kendo.init) | CWE-95 · Code Injection | 5.4 | 🟡 Medium |
+| [CVE-2026-106159](https://abhihackz.com/cve/CVE-2026-106159/) | Kendo UI for jQuery (ToolBar ButtonGroup) <sub>(co-credited)</sub> | CWE-80 · XSS | 4.7 | 🟡 Medium |
 | [CVE-2026-77168](https://abhihackz.com/cve/CVE-2026-77168/) | Revive Adserver | CWE-352 · CSRF | 4.3 | 🟡 Medium |
 
 
