@@ -8,7 +8,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1118?style=flat-square&logo=linkedin&logoColor=27C6DC)](https://www.linkedin.com/in/abhi-hackz/)
 [![HackerOne](https://img.shields.io/badge/HackerOne-abhi__hackz-0B1118?style=flat-square&logo=hackerone&logoColor=E7EDF5)](https://hackerone.com/abhi_hackz)
 [![Bugcrowd](https://img.shields.io/badge/Bugcrowd-Abhi__Hackz-0B1118?style=flat-square&logo=bugcrowd&logoColor=FF9F43)](https://bugcrowd.com/h/Abhi_Hackz)
-[![CVEs](https://img.shields.io/badge/CVEs-40-0B1118?style=flat-square&labelColor=0B1118&color=3CE88F)](https://abhihackz.com/cve/)
+[![CVEs](https://img.shields.io/badge/CVEs-42-0B1118?style=flat-square&labelColor=0B1118&color=3CE88F)](https://abhihackz.com/cve/)
 [![Hire](https://img.shields.io/badge/Book_an_engagement-3CE88F?style=flat-square&logo=protonmail&logoColor=0B1118)](https://abhihackz.com/contact/)
 
 </div>
@@ -25,10 +25,10 @@
 
 I break software the way real attackers do — then prove it, so the fix is never up for debate.
 **5+ years** of offensive security across web, API, mobile, cloud, network and AI/LLM systems,
-**1000+ applications and infrastructures** assessed, and **40 published CVEs** credited by the
+**1000+ applications and infrastructures** assessed, and **42 published CVEs** credited by the
 Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 
-<p align="center"><img src="./assets/stats.svg" width="100%" alt="40 published CVEs (1 critical, 17 high, 22 medium), 4 security advisories, 11 Halls of Fame and acknowledgements, 6 certifications" /></p>
+<p align="center"><img src="./assets/stats.svg" width="100%" alt="42 published CVEs (1 critical, 17 high, 24 medium), 4 security advisories, 11 Halls of Fame and acknowledgements, 6 certifications" /></p>
 
 ## `02` &nbsp;Key Findings
 
@@ -45,7 +45,7 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [**CVE-2026-118975**](https://abhihackz.com/cve/CVE-2026-118975/) | Progress Telerik Reporting | XML external entity injection in SVG processing | 🟡 6.5 |
 
 <details>
-<summary><b>📂 Full disclosure log — 40 CVEs</b></summary>
+<summary><b>📂 Full disclosure log — 42 CVEs</b></summary>
 <br/>
 
 | CVE | Product | Weakness | CVSS | Severity |
@@ -88,7 +88,9 @@ Microsoft, Progress Software and HackerOne CVE Numbering Authorities.
 | [CVE-2026-106161](https://abhihackz.com/cve/CVE-2026-106161/) | Kendo UI for jQuery | CWE-80 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-138701](https://abhihackz.com/cve/CVE-2026-138701/) | Telerik UI for Blazor (TreeView) | CWE-79 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-124686](https://abhihackz.com/cve/CVE-2026-124686/) | Kendo UI for jQuery (kendo.init) | CWE-95 · Code Injection | 5.4 | 🟡 Medium |
+| [CVE-2026-124707](https://abhihackz.com/cve/CVE-2026-124707/) | Telerik UI for ASP.NET Core & MVC (client templates) | CWE-79 · XSS | 5.4 | 🟡 Medium |
 | [CVE-2026-106159](https://abhihackz.com/cve/CVE-2026-106159/) | Kendo UI for jQuery (ToolBar ButtonGroup) <sub>(co-credited)</sub> | CWE-80 · XSS | 4.7 | 🟡 Medium |
+| [CVE-2026-124706](https://abhihackz.com/cve/CVE-2026-124706/) | Telerik UI for ASP.NET Core & MVC (URL serialization) | CWE-79 · XSS | 4.4 | 🟡 Medium |
 | [CVE-2026-77168](https://abhihackz.com/cve/CVE-2026-77168/) | Revive Adserver | CWE-352 · CSRF | 4.3 | 🟡 Medium |
 
 

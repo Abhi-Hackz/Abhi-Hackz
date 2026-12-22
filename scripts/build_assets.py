@@ -121,7 +121,7 @@ def header():
     blk, t = prompt(222, "cat ./recon/summary.txt", t)
     p.append(blk)
     t += .3
-    stats = [("40", "published CVEs", GREEN), ("MSRC", "+ NASA Hall of Fame", CYAN), ("1000+", "apps secured", AMBER)]
+    stats = [("42", "published CVEs", GREEN), ("MSRC", "+ NASA Hall of Fame", CYAN), ("1000+", "apps secured", AMBER)]
     sx = x0
     for i, (big, small, col) in enumerate(stats):
         g = (f'<text x="{sx}" y="256" font-family="{MONO}" font-size="20" font-weight="700" fill="{col}">{big}</text>'
@@ -144,14 +144,14 @@ def header():
 # --------------------------------------------------------------------------- stats card
 def stats():
     W, H = 1000, 250
-    crit, high, med = 1, 17, 22
+    crit, high, med = 1, 17, 24
     tot = crit + high + med
-    p = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="40 published CVEs: 1 critical, 17 high, 22 medium. 4 security advisories. 11 Hall of Fame recognitions. 6 certifications.">
+    p = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="42 published CVEs: 1 critical, 17 high, 24 medium. 4 security advisories. 11 Hall of Fame recognitions. 6 certifications.">
 <title>Disclosure metrics</title>
 <rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="14" fill="{BG}" stroke="{BORDER}" stroke-width="1.5"/>
 <text x="32" y="40" font-family="{MONO}" font-size="12" fill="{DIM}" letter-spacing="2">DISCLOSURE METRICS</text>
 <text x="{W - 32}" y="40" text-anchor="end" font-family="{MONO}" font-size="12" fill="{DIM}">CNAs: Microsoft · Progress Software · HackerOne</text>''']
-    cards = [("40", "Published CVEs", GREEN), ("4", "Security advisories", CYAN),
+    cards = [("42", "Published CVEs", GREEN), ("4", "Security advisories", CYAN),
              ("11", "Halls of Fame &amp; acks", AMBER), ("6", "Certifications", GREEN)]
     cw = (W - 64 - 3 * 16) / 4
     for i, (n, lab, col) in enumerate(cards):
